@@ -1,4 +1,4 @@
-html {
+.html {
     font-family: Ubuntu, sans-serif;
     font-weight: 400;
 }
@@ -22,8 +22,9 @@ h6 {
     padding: 0 15px;
 }
 
-article {
+.article {
     padding-top: 80px;
+    padding-bottom: 120px;
 }
 
 .article-title {
@@ -43,6 +44,7 @@ article {
 .article-title-medium {
     max-width: 596px;
     font-size: 36px;
+    color: #2c332f;
 }
 
 .article-text {
@@ -50,22 +52,29 @@ article {
     font-weight: 400;
     font-style: 16px;
     line-height: 130%;
-    color: #535755;
+    color:  #535755;
 }
 
 .article-mb {
     margin-bottom: 80px;
 }
 
-.article-img {
+.article-img,
+.article-video {
     width: 100%;
+    margin-bottom: 20px;
 }
 
 .article-list {
-    margin-top: 0;
+    margin-top: 0px;
     padding-left: 14px;
+    color:  #535755;
 }
 
 .article-item {
     margin-bottom: 12px;
+}
+
+.article-video {
+    margin-bottom: 40px;
 }
